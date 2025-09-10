@@ -1,0 +1,89 @@
+/* 
+Bootstrap Components
+These are pre-built UI parts styled with classes. You just write the right HTML structure and add classes.
+
+Navbar:
+- Use <nav class="navbar navbar-expand-lg navbar-light bg-light"> for a responsive navbar.
+- navbar-expand-lg makes it collapsible on small screens.
+- Add navbar-brand for logo/text, navbar-nav for links, and navbar-toggler for mobile menu.
+
+Cards:
+- Use <div class="card"> with <div class="card-body"> for content.
+- Add card-title, card-text, card-img-top.
+- Cards support headers, footers, lists, and images with consistent styling.
+
+Buttons:
+- Use btn as base, then btn-primary, btn-secondary, btn-success, etc.
+- Outline buttons: btn-outline-dark, btn-outline-success.
+- Sizes: btn-sm, btn-lg.
+- Block button: w-100 or d-block.
+
+Forms:
+- Inputs use form-control for consistent look.
+- Wrap in form-group or spacing utilities like mb-3.
+- For checkboxes/radios, use form-check and form-check-input.
+- Labels: form-label, place before input.
+
+Modal:
+- Modal is a popup dialog.
+- Structure: modal, modal-dialog, modal-content, modal-header, modal-body, modal-footer.
+- Trigger with data-bs-toggle="modal" and data-bs-target="#id".
+
+Alerts:
+- Simple messages styled with alert classes.
+- alert-success, alert-danger, alert-warning, alert-info.
+- Add alert-dismissible and a close button to make them removable.
+
+Dropdown:
+- Wrap in dropdown class with a button using data-bs-toggle="dropdown".
+- Menu is inside dropdown-menu with items styled as dropdown-item.
+
+Summary:
+Bootstrap components = ready-to-use UI blocks.  
+We get structure + classes, and JavaScript handles interactive parts (modal, dropdown, carousel).  
+Use them as-is or combine with utilities for customization.
+*/
+
+.container {
+    background-color: yellow;
+}
+
+/* 
+Bootstrap Container Widths at Different Breakpoints
+
+Breakpoints:
+- Extra small: <576px
+- Small:      ≥576px
+- Medium:     ≥768px
+- Large:      ≥992px
+- X-Large:    ≥1200px
+- XX-Large:   ≥1400px
+
+Container Widths:
+.container      100% | 540px | 720px | 960px | 1140px | 1320px
+.container-sm   100% | 540px | 720px | 960px | 1140px | 1320px
+.container-md   100% | 100%  | 720px | 960px | 1140px | 1320px
+.container-lg   100% | 100%  | 100%  | 960px | 1140px | 1320px
+.container-xl   100% | 100%  | 100%  | 100%  | 1140px | 1320px
+.container-xxl  100% | 100%  | 100%  | 100%  | 100%   | 1320px
+.container-fluid 100% | 100% | 100%  | 100%  | 100%   | 100%
+
+Notes:
+- ".container" adapts max-width at each breakpoint.
+- ".container-sm", ".container-md", etc. apply max-width only from that breakpoint upward.
+- ".container-fluid" always spans 100% width regardless of screen size.
+*/
+
+/*
+Bootstrap Button Classes:
+- .btn : base class that applies Bootstrap’s button styling (padding, border, font).
+- .btn-primary : primary action button, blue background.
+- .btn-secondary : secondary action button, gray background.
+- .btn-success : indicates success/positive action, green background.
+- .btn-danger : indicates danger/destructive action, red background.
+- .btn-warning : warning/attention button, yellow background.
+- .btn-info : informational action, light blue background.
+- .btn-light : light background button.
+- .btn-dark : dark background button.
+- .btn-link : styled as a hyperlink instead of a button.
+*/

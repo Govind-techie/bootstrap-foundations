@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- BootStrap CSS (stylesheet)-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-" crossorigin="anonymous">
+
+    <!-- StyleSheets -->
+    <link rel="stylesheet" href="03_layouts.css">
+    <title>BootStrap-CSS</title>
+</head>
+
+<body>
+    <!-- JavaScript BootStrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-"crossorigin="anonymous"></script>
+        
+    <div class="container">
+        <h2>Grid Layout</h2>
+
+        <div class="row">
+            <div class="col bg-success">one</div>
+            <div class="col bg-danger">two</div>
+            <!-- Each column takes equal width by default, automatically dividing the row space evenly as 6 units each. -->
+        </div>
+        <br>
+        <div class="row">
+            <div class="col bg-primary">one</div>
+            <div class="col bg-danger">two</div>
+            <div class="col bg-success">three</div>
+            <!-- Each column automatically takes equal width, dividing the row space evenly among all three columns as 4 units each. -->
+        </div>
+    </div>
+
+    <!-- 
+    Note: Bootstrap columns are based on a 12-unit grid. 
+    - You can specify the width of each column using .col-(number) classes, where (number) is 1–12.
+    - If the sum of the column units in a row is less than 12, the remaining space stays empty.
+    - If the sum equals 12, the columns fill the row completely.
+    - Using only .col without a number automatically divides the available space equally among all columns.
+
+    Refer to 03_layouts.css for detailed notes and examples on Bootstrap grid layouts.
+    -->
+
+    <!-- Grid Options (Responsiveness) -->
+     
+
+    </body>
+</html>

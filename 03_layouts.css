@@ -1,0 +1,100 @@
+/* 
+Bootstrap Layouts
+
+Bootstrap provides a responsive, mobile-first grid system and layout utilities to create structured and adaptive designs.
+
+Key points:
+- Grid system: uses .container, .row, and .col-* classes for responsive layouts.
+- Containers: 
+    - .container: fixed-width responsive container
+    - .container-fluid: full-width container
+    - .container-{breakpoint}: width adapts starting from the specified breakpoint
+- Rows and columns: 
+    - .row groups columns
+    - .col, .col-{size}, .col-{breakpoint}-{size} define column widths
+- Utilities:
+    - Spacing: .m-*, .p-*, etc.
+    - Display & Flex: .d-*, .flex-*, justify-content-*, align-items-*
+    - Positioning: .position-*, .top-*, .start-*, etc.
+- Responsive breakpoints: xs, sm, md, lg, xl, xxl
+- Use these classes together to create complex, responsive layouts without writing custom CSS.
+*/
+
+/* 
+Bootstrap Grid Layouts
+
+Bootstrap uses a 12-column, responsive grid system to structure content. Key concepts:
+
+1. Containers:
+   - .container: fixed-width, responsive.
+   - .container-fluid: full-width.
+   - .container-{breakpoint}: starts being fixed-width from the specified breakpoint.
+
+2. Rows:
+   - .row creates horizontal groups of columns.
+   - Use .row to wrap columns and ensure proper spacing (gutter).
+
+3. Columns:
+   - .col: auto-sized column.
+   - .col-{size}: fixed column width based on 12-grid system.
+   - .col-{breakpoint}-{size}: column width applied at the specified breakpoint.
+   - Columns in a row sum up to 12 units (can be less, auto-fills remaining space).
+
+4. Breakpoints:
+   - xs (default), sm, md, lg, xl, xxl.
+   - Example: .col-md-6 → column takes 6/12 width starting at md breakpoint.
+
+5. Nesting:
+   - Columns can contain rows, which in turn contain more columns for nested layouts.
+
+6. Offsets & Ordering:
+   - .offset-{breakpoint}-{size} to shift columns.
+   - .order-{breakpoint}-{number} to change visual order.
+
+7. Gutter & Spacing:
+   - Horizontal padding is applied automatically via .row gutters.
+   - Use spacing utilities (.g-*, .gx-*, .gy-*) to adjust gaps between columns.
+
+Example:
+
+<div class="container">
+  <div class="row">
+    <div class="col-md-6">Column 1</div>
+    <div class="col-md-6">Column 2</div>
+  </div>
+</div>
+*/
+
+
+/* 
+Bootstrap Grid Options
+
+Bootstrap's grid system adapts across all six default breakpoints (and any custom breakpoints).
+
+Default breakpoints:
+
+- Extra small (xs)     <576px
+- Small (sm)           ≥576px
+- Medium (md)          ≥768px
+- Large (lg)           ≥992px
+- Extra large (xl)     ≥1200px
+- Extra extra large (xxl) ≥1400px
+
+Grid details per breakpoint:
+
+| Breakpoint | Container Max-Width | Class Prefix | # of Columns | Gutter Width | Nestable | Column Ordering |
+|------------|------------------|--------------|--------------|--------------|----------|----------------|
+| xs         | auto (none)      | .col-        | 12           | 1.5rem       | Yes      | Yes            |
+| sm         | 540px            | .col-sm-     | 12           | 1.5rem       | Yes      | Yes            |
+| md         | 720px            | .col-md-     | 12           | 1.5rem       | Yes      | Yes            |
+| lg         | 960px            | .col-lg-     | 12           | 1.5rem       | Yes      | Yes            |
+| xl         | 1140px           | .col-xl-     | 12           | 1.5rem       | Yes      | Yes            |
+| xxl        | 1320px           | .col-xxl-    | 12           | 1.5rem       | Yes      | Yes            |
+
+Notes:
+- Gutter width is horizontal spacing between columns (.75rem left and right).
+- Columns can be nested inside other columns.
+- Column ordering can be controlled using .order-* classes.
+- Use appropriate class prefixes per breakpoint to create responsive layouts.
+*/
+

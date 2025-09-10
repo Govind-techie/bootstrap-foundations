@@ -1,0 +1,39 @@
+/* 
+# Bootstrap - CSS
+
+Bootstrap is a CSS framework that saves time by giving us pre-defined classes.
+We don’t need to write new CSS for everything — instead, we add classes in HTML.
+
+How it works:
+- Layout: use container, row, and col classes to create responsive grids.
+  Example: <div class="container"><div class="row"><div class="col-6">...</div></div></div>
+
+- Spacing: margin and padding classes like mt-3, mb-4, px-2, py-5.
+  "m" = margin, "p" = padding, followed by side (t=top, b=bottom, x=left+right, y=top+bottom).
+
+- Display & Flex: d-flex, d-block, d-none to show/hide or arrange elements.
+  Combine with justify-content-center, align-items-center for centering.
+
+- Typography: classes like text-center, text-start, fw-bold, text-muted, text-primary.
+  They instantly change alignment, weight, or color without writing CSS.
+
+- Colors & Background: text-danger, text-success, bg-primary, bg-light.
+  Use these to quickly apply Bootstrap’s theme colors.
+
+- Buttons: always start with btn, then choose a style like btn-primary, btn-secondary, btn-outline-dark.
+
+- Components: Bootstrap has ready parts like navbar, card, carousel, modal.
+  Just add the right HTML structure + classes and they get styled.
+
+Tips:
+1. Always try to use Bootstrap classes first before writing custom CSS.
+2. Place your custom CSS file after the Bootstrap link so overrides apply.
+3. Utilities (like spacing, text, display) are the fastest way to style — learn the patterns.
+4. Responsive behavior is built-in: use breakpoints like col-md-6 or d-lg-block for screen-specific changes.
+
+Summary:
+Bootstrap = “CSS ready to use by classes.”  
+Instead of reinventing styles, we add class names in HTML.  
+Custom CSS is only for special tweaks or unique designs.
+*/
+

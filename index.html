@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- BootStrap CSS (stylesheet)-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-" crossorigin="anonymous">
+
+    <!-- StyleSheets -->
+    <link rel="stylesheet" href="01_bootStrap.css">
+    <link rel="stylesheet" href="02_components.css">
+    <title>BootStrap-CSS</title>
+</head>
+
+<body>
+    <!-- JavaScript BootStrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-"
+        crossorigin="anonymous"></script>
+
+    <!-- This button has no Bootstrap class applied, so it shows the browser’s default styling -->
+    <button>Click Me</button>
+
+    <!-- This button uses the Bootstrap 'btn-danger' class which applies predefined styles such as a red background, padding, and other button styling -->
+    <button class="btn-danger">Click Me</button>
+
+    <!-- 
+    The Bootstrap 'container' class centers the content on the page and provides 
+    responsive horizontal padding. It also applies a max-width that adapts at 
+    different breakpoints, so the content stays neatly aligned with spacing on 
+    large and small screens. 
+
+    Note => For example, .container has a fixed max-width that changes at breakpoints,
+    .container-fluid always spans 100% width, and .container-md or other breakpoint-specific
+    containers apply max-width starting from that screen size.
+
+    {Refer Bootstrap Docs or components.css file for more}
+    -->
+    <div class="container">
+        <h2>Bootstrap Demo</h2>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Odio, magni nulla? Eos nostrum molestias ad rem
+            facilis id aliquam maxime accusamus commodi, ullam cumque alias enim culpa, repudiandae eius? Aperiam!
+            Beatae exercitationem id molestias eligendi vitae, temporibus voluptate nihil eveniet minus quasi enim natus
+            assumenda adipisci cum fugit animi. Sed minima dolorem tempora voluptatem hic eum at nam perferendis
+            corrupti.
+            Laborum quo error enim eius inventore iusto debitis tenetur reiciendis voluptatibus sunt cumque amet dolorem
+            laboriosam, dicta, numquam minima neque delectus minus vero sit perspiciatis veniam. Impedit nesciunt
+            recusandae voluptatem.
+            Quod iure, magnam dolore magni aliquid eum praesentium veniam ad nam molestiae culpa consectetur, eos et,
+            ducimus harum exercitationem? Nulla, molestias! Nostrum ullam molestias, eaque cum repellendus assumenda
+            officia? Quisquam.
+            Sequi fugiat quasi, dolore mollitia cupiditate blanditiis placeat suscipit? Quibusdam, eligendi saepe. Ab
+            sequi tenetur ut, enim repellendus molestiae inventore rem blanditiis quae, consequuntur doloremque, aliquid
+            similique impedit temporibus vel?
+        </p>
+    </div>
+
+
+
+    <!-- Note: All these Bootstrap classes (btn-primary, btn-secondary, btn-success, etc.) apply different styles to buttons. 
+         For custom styles or overrides or more info, refer to the components.css file. -->
+
+    <button type="button" class="btn btn-primary">Primary</button>
+    <button type="button" class="btn btn-secondary">Secondary</button>
+    <button type="button" class="btn btn-success">Success</button>
+    <button type="button" class="btn btn-danger">Danger</button>
+    <button type="button" class="btn btn-warning">Warning</button>
+    <button type="button" class="btn btn-info">Info</button>
+    <button type="button" class="btn btn-light">Light</button>
+    <button type="button" class="btn btn-dark">Dark</button>
+    <button type="button" class="btn btn-link">Link</button>
+
+    <!-- 
+    Outline Buttons
+
+    Bootstrap 'btn-outline-*' classes create buttons with only a colored border 
+    and text instead of a solid background. 
+    Example: .btn-outline-primary gives a blue border/text and turns solid on hover.
+    -->
+    <button type="button" class="btn btn-outline-primary">Outline Button</button>
+
+    <!-- 
+    Button Size
+
+    Bootstrap provides size modifier classes for buttons:
+    - .btn-lg : makes a larger button with increased padding and font size.
+    - .btn-sm : makes a smaller button with reduced padding and font size.
+    If no size class is added, the button uses the default medium size.
+    -->
+    <button type="button" class="btn btn-lg">Large Button</button>
+    <button type="button" class="btn btn-sm">Small Button</button>
+
+    <!-- 
+    Disabled State
+
+    Adding the "disabled" attribute to a button makes it non-interactive.
+    Bootstrap applies reduced opacity and removes hover/focus effects 
+    to visually indicate the disabled state.
+    -->
+    <button type="button" class="btn" disabled>Disabled</button>
+
+    <!-- 
+    Button Tags
+
+    Bootstrap allows different HTML elements to be styled as buttons.
+    - Using <a> with class="btn" turns a link into a button-styled element.
+    - The button will behave like a normal link (navigating on click), but look like a button.
+    - You can also use <button> or <input> with .btn classes — all get the same consistent styling.
+    -->
+    <a href="#" class="btn btn-outline-dark">Google</a>
+
+    <!-- 
+    Badges
+
+    Bootstrap badges are small count or label indicators.
+    - Use the .badge class to create them.
+    - Contextual color classes (like .bg-secondary, .bg-primary, .bg-success) change their background color.
+    -->
+
+    <h1>Example heading <span class="badge bg-secondary">New</span></h1>
+    <h2>Example heading <span class="badge bg-secondary">New</span></h2>
+    <h3>Example heading <span class="badge bg-secondary">New</span></h3>
+    <h4>Example heading <span class="badge bg-secondary">New</span></h4>
+    <h5>Example heading <span class="badge bg-secondary">New</span></h5>
+    <h6>Example heading <span class="badge bg-secondary">New</span></h6>
+
+    <!-- 
+    Badge inside a button: shows a count or label directly within the button for extra info.
+    -->
+    <button type="button" class="btn btn-primary">
+        Notifications <span class="badge bg-secondary">4</span>
+    </button>
+
+    <!-- 
+    Badge with positioning utilities:
+    - .position-relative on the button sets a positioning context.
+    - .position-absolute, .top-0, .start-100, .translate-middle place the badge at the top right corner.
+    - .rounded-pill gives the badge a pill shape.
+    -->
+    <button type="button" class="btn btn-primary position-relative">
+        Inbox
+        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+            99+
+            <span class="visually-hidden">unread messages</span>
+        </span>
+    </button>
+
+    <!-- 
+    Badge as an alert indicator:
+    - Uses .position-relative on parent and .position-absolute on badge.
+    - .p-2 adds padding, .bg-danger makes it red, .rounded-circle gives it a circular shape.
+    - Useful for showing status or alert dots on icons.
+    -->
+    <button type="button" class="btn btn-primary position-relative">
+        Profile
+        <span
+            class="position-absolute top-0 start-100 translate-middle p-2 bg-danger border border-light rounded-circle">
+            <span class="visually-hidden">New alerts</span>
+        </span>
+    </button>
+
+    <!-- 
+    Pill Badges
+
+    Bootstrap provides .rounded-pill to give badges a pill-like (oval) shape 
+    instead of the default rectangular style.
+    You can combine this with contextual background classes 
+    (like .bg-primary, .bg-success) to change the badge color.
+    -->
+    <span class="badge rounded-pill bg-primary">Primary</span>
+
+    <!-- 
+    Alerts
+
+    Bootstrap provides contextual alert components for feedback messages.
+    - Base class: .alert for styling.
+    - Variants: .alert-primary, .alert-success, .alert-danger, .alert-warning, etc.
+    - role="alert" ensures accessibility by informing assistive technologies.
+    - Alerts can contain any length of text and an optional close button.
+    - For dismissible alerts, add .alert-dismissible and use Bootstrap’s JS plugin to enable closing.
+    -->
+
+    <div class="alert alert-primary" role="alert">
+        A simple primary alert—check it out!
+    </div>
+
+
+    <!-- 
+        Dismissing Alerts
+        
+        To make an alert dismissible:
+        - Add the .alert-dismissible class to the alert container.
+        - Include a close button with the attribute data-bs-dismiss="alert".
+        - Optionally, use .fade and .show for smooth animation.
+        - Ensure Bootstrap's JavaScript is loaded for functionality.
+    -->
+
+    <div class="alert alert-warning alert-dismissible fade show" role="alert">
+        <strong>Holy guacamole!</strong> You should check in on some of those fields below.
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+
+    <!-- 
+    For additional alert styles, variations, and properties, refer to the official Bootstrap documentation. 
+    This will provide guidance on contextual classes, dismissible alerts, and advanced usage.
+    -->
+
+    <!-- 
+    Button Group
+
+    Bootstrap button groups allow you to group multiple buttons together on a single line.
+    - Use the .btn-group container and set role="group".
+    - Buttons inside can have any Bootstrap button classes (.btn-primary, .btn-secondary, etc.).
+    - Helpful for toolbar-style layouts or grouping related actions.
+    -->
+    <div class="btn-group" role="group" aria-label="Basic example">
+        <button type="button" class="btn btn-outline-primary">Left</button>
+        <button type="button" class="btn btn-outline-primary">Middle</button>
+        <button type="button" class="btn btn-outline-primary">Right</button>
+    </div>
+
+    <!-- 
+    Navbar
+
+    Key points:
+    - Wrap with .navbar and add .navbar-expand{-sm|-md|-lg|-xl|-xxl} for responsive collapsing.
+    - Use color scheme classes like .navbar-light or .navbar-dark and a background class.
+    - Use .navbar-brand for branding, .navbar-nav for navigation links, .navbar-text for text, and .navbar-toggler with .collapse for collapsible content.
+    - Use containers (.container or .container-fluid) to control horizontal width.
+    - Spacing and flex utility classes can control alignment inside the navbar.
+    - Responsive behavior depends on the Collapse JS plugin.
+    - Accessibility: use <nav> element or add role="navigation", and aria-current="page" for the active item.
+    -->
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Navbar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Link</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 
+    Cards
+
+    Bootstrap cards are flexible content containers with multiple options:
+    - Use .card as the main container.
+    - .card-img-top for images at the top.
+    - .card-body for content like .card-title, .card-text, and buttons.
+    - Cards can include headers, footers, lists, and images.
+    - Use button classes inside cards for actions.
+    -->
+    <div class="card" style="width: 18rem;">
+        <img src="image.webp" class="card-img-top" alt="image">
+        <div class="card-body">
+            <h5 class="card-title">Card title</h5>
+            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's
+                content.</p>
+            <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+    </div>
+
+</body>
+
+</html>
