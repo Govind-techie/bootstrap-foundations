@@ -1,0 +1,30 @@
+
+/* 
+Bootstrap Forms
+
+-> Bootstrap provides a consistent and responsive way to style and manage forms across devices.
+
+Key points:
+- Form controls:
+    - Use .form-control for text inputs, textareas, and selects to get consistent full-width styling.
+    - Use .form-label for properly styled labels.
+    - Use .form-select for custom-styled dropdowns.
+- Checkboxes and Radios:
+    - Use .form-check as a wrapper.
+    - .form-check-input for the input element.
+    - .form-check-label for the associated label.
+- Input groups:
+    - Use .input-group to prepend or append text, icons, or buttons.
+    - Combine with .input-group-text for labels or symbols inside inputs.
+- Form layout options:
+    - .form-inline for inline forms.
+    - Use Bootstrap grid (.row, .col-*) to align and arrange form fields responsively.
+- Validation:
+    - .is-valid and .is-invalid classes to show feedback states.
+    - .valid-feedback and .invalid-feedback for messages.
+- Utilities:
+    - Spacing (.mb-*, .mt-*) to adjust gaps between fields.
+    - Use .form-floating to create floating labels for inputs.
+- Responsive design:
+    - Forms adapt automatically with grid breakpoints (xs, sm, md, lg, xl, xxl).
+*/

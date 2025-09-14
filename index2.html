@@ -15,8 +15,9 @@
 
 <body>
     <!-- JavaScript BootStrap -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-"crossorigin="anonymous"></script>
-        
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-"
+        crossorigin="anonymous"></script>
+
     <div class="container">
         <h2>Grid Layout</h2>
 
@@ -45,7 +46,55 @@
     -->
 
     <!-- Grid Options (Responsiveness) -->
-     
+    <!-- Example demonstrating responsive grid columns using different breakpoints -->
+    <div class="container mt-4">
+        <h3>Responsive Grid Example</h3>
+        <!-- Note: p-3 adds medium padding inside the columns, mt-4 adds top margin to the container -->
+        <div class="row">
+            <!-- On small devices and above, this column takes 12 units (full width),
+                 on medium devices and above it takes 6 units (half width),
+                 and on large devices and above it takes 4 units (one third width) -->
+            <div class="col-sm-12 col-md-6 col-lg-4 bg-info text-white p-3">
+                Responsive Column 1
+            </div>
+            <!-- On small devices and above, this column takes 12 units (full width),
+                 on medium devices and above it takes 6 units (half width),
+                 and on large devices and above it takes 4 units (one third width) -->
+            <div class="col-sm-12 col-md-6 col-lg-4 bg-warning p-3">
+                Responsive Column 2
+            </div>
+            <!-- On small devices and above, this column takes 12 units (full width),
+                 on medium devices and above it takes 12 units (full width),
+                 and on large devices and above it takes 4 units (one third width) -->
+            <div class="col-sm-12 col-md-12 col-lg-4 bg-danger text-white p-3">
+                Responsive Column 3
+            </div>
+        </div>
+    </div>
 
-    </body>
+    <!-- 
+    Vertical Alignment
+
+    Bootstrap provides utility classes to control vertical alignment within rows:
+    - Use .align-self-start to align a column at the top.
+    - Use .align-self-center to vertically center a column within the row.
+    - Use .align-self-end to align a column at the bottom.
+    - These classes apply to individual columns, allowing mixed vertical alignments in the same row.
+    -->
+    <div class="container">
+        <div class="row">
+            <div class="col align-self-start bg-success">
+                One
+            </div>
+            <div class="col align-self-center bg-warning">
+                two
+            </div>
+            <div class="col align-self-end bg-danger">
+                three
+            </div>
+        </div>
+    </div>
+
+</body>
+
 </html>

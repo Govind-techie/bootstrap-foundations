@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Pricing Page</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 
+    ===============================================
+    BOOTSTRAP PRACTICE ASSIGNMENT - PROBLEM STATEMENT
+    ===============================================
+    
+    OBJECTIVE: Create a pricing page layout using Bootstrap framework
+    
+    REQUIREMENTS:
+    ✓ Use ONLY Bootstrap styling (NO custom CSS file allowed)
+    ✓ Must use Bootstrap's grid system for layout structure
+    ✓ Must use Bootstrap's flexbox utilities for alignment
+    ✓ Must use Bootstrap's margin utilities for spacing
+    ✓ Must use Bootstrap's card components for pricing cards
+    ✓ Must use Bootstrap's button components for call-to-action buttons
+    ✓ Layout must be responsive and work on different screen sizes
+    
+    RESPONSIVE BEHAVIOR:
+    ✓ Desktop: Show all pricing cards in a single row
+    ✓ Medium screens (≥768px): Adapt layout for medium screen sizes
+    ✓ Mobile: Stack cards vertically for optimal mobile viewing
+    
+    CHALLENGE:
+    ✓ Research and implement Bootstrap classes not covered in lectures
+    ✓ Achieve the exact layout shown in the assignment reference images
+    ✓ Ensure proper spacing, alignment, and visual hierarchy
+    
+    SOLUTION APPROACH:
+    ✓ Used Bootstrap 5.3.2 via CDN
+    ✓ Implemented responsive grid with col-12, col-md-6, col-lg-4
+    ✓ Applied flexbox utilities (d-flex, flex-column, justify-content-center)
+    ✓ Used margin utilities (my-5, mb-3, mt-auto, etc.)
+    ✓ Created card components with proper structure
+    ✓ Implemented responsive button styling
+    ✓ Added visual enhancements with shadows and borders
+    
+    ===============================================
+    -->
+    <div class="container my-5">
+        <!-- Header Section -->
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold mb-3">Pricing</h1>
+            <p class="lead text-muted">Choose the plan that's right for you</p>
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="row g-4 justify-content-center">
+            <!-- Basic Plan -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-light text-center py-3">
+                        <h4 class="my-0 fw-normal">Basic</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-center">$10<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4">
+                            <li class="mb-2">✓ 10 users included</li>
+                            <li class="mb-2">✓ 2 GB of storage</li>
+                            <li class="mb-2">✓ Email support</li>
+                            <li class="mb-2">✓ Help center access</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <button type="button" class="btn btn-outline-primary btn-lg w-100">Get started</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pro Plan -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm border-primary">
+                    <div class="card-header bg-primary text-white text-center py-3">
+                        <h4 class="my-0 fw-normal">Pro</h4>
+                        <small>Most Popular</small>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-center">$25<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4">
+                            <li class="mb-2">✓ 25 users included</li>
+                            <li class="mb-2">✓ 10 GB of storage</li>
+                            <li class="mb-2">✓ Priority email support</li>
+                            <li class="mb-2">✓ Help center access</li>
+                            <li class="mb-2">✓ Phone support</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <button type="button" class="btn btn-primary btn-lg w-100">Get started</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Enterprise Plan -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-light text-center py-3">
+                        <h4 class="my-0 fw-normal">Enterprise</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-center">$50<small class="text-muted fw-light">/mo</small></h1>
+                        <ul class="list-unstyled mt-3 mb-4">
+                            <li class="mb-2">✓ 100 users included</li>
+                            <li class="mb-2">✓ 100 GB of storage</li>
+                            <li class="mb-2">✓ Priority email support</li>
+                            <li class="mb-2">✓ Help center access</li>
+                            <li class="mb-2">✓ Phone support</li>
+                            <li class="mb-2">✓ Custom integrations</li>
+                        </ul>
+                        <div class="mt-auto">
+                            <button type="button" class="btn btn-outline-primary btn-lg w-100">Contact us</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Section -->
+        <div class="text-center mt-5">
+            <p class="text-muted">All plans include our basic features. Upgrade or downgrade at any time.</p>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS (Optional - for interactive components) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
